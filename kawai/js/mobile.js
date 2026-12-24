@@ -69,7 +69,7 @@ var CFG = {
 
 /* ---------- 狀態 ---------- */
 var S = {
-  ver:'2002', mode:'title', board:null, sel:null, hover:null, hint:null,
+  ver:'2004', mode:'title', board:null, sel:null, hover:null, hint:null,
   level:0, score:0, remain:0, color:0, busy:false,
   timeLeft:0, timeLimit:0, elapsed:0, lastTick:0,
   chances:10,                       /* 2002 殘局機會 */

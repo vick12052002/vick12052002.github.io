@@ -4,11 +4,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>KAWAI 連連看 2002–2005</title>
+<!-- 加入主畫面圖示（iPhone/iPad 用 apple-touch-icon，Android 用 192） -->
+<link rel="apple-touch-icon" sizes="180x180" href="image/app_icon_180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="image/app_icon_192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="image/icon_2004.png">
+<meta name="apple-mobile-web-app-title" content="連連看">
 <script>/* 手機用手機版；iPad、Android 平板與電腦用電腦版。網址 ?mobile=1/0 可強制指定 */
 var MOBILE=(function(){var q=new URLSearchParams(location.search).get("mobile"),ua=navigator.userAgent;
 if(q==="1")return true;if(q==="0")return false;
 return !/iPad|Tablet/.test(ua)&&/Mobi|iPhone|iPod/.test(ua);})();
-document.write('<link rel="stylesheet" href="css/'+(MOBILE?"mobile":"style")+'.css?v=82">');</script>
+document.write('<link rel="stylesheet" href="css/'+(MOBILE?"mobile":"style")+'.css?v=83">');</script>
 </head>
 <body>
 <div id="app">
@@ -16,9 +21,9 @@ document.write('<link rel="stylesheet" href="css/'+(MOBILE?"mobile":"style")+'.c
   <nav id="railLeft">
     <div id="apptitle">連連看</div>
     <div id="verBtns">
-      <button class="ver on" data-ver="2002"><img src="image/icon_2002.png" alt="">2002</button>
+      <button class="ver" data-ver="2002"><img src="image/icon_2002.png" alt="">2002</button>
       <button class="ver" data-ver="2003"><img src="image/icon_2003.png" alt="">2003</button>
-      <button class="ver" data-ver="2004"><img src="image/icon_2004.png" alt="">2004</button>
+      <button class="ver on" data-ver="2004"><img src="image/icon_2004.png" alt="">2004</button>
       <button class="ver" data-ver="2005"><img src="image/icon_2003.png" alt="">2005</button>
     </div>
     <button id="tNew" class="pill primary">新局</button>
@@ -49,11 +54,11 @@ document.write('<link rel="stylesheet" href="css/'+(MOBILE?"mobile":"style")+'.c
   </div>
 </div>
 
-<script src="js/data.js?v=82"></script>
-<script src="js/midi_data.js?v=82"></script>
-<script src="js/bank.js?v=82"></script>
-<script src="js/music.js?v=82"></script>
-<script>document.write('<script src="js/'+(MOBILE?"mobile":"game")+'.js?v=82"><\/script>');</script>
+<script src="js/data.js?v=83"></script>
+<script src="js/midi_data.js?v=83"></script>
+<script src="js/bank.js?v=83"></script>
+<script src="js/music.js?v=83"></script>
+<script>document.write('<script src="js/'+(MOBILE?"mobile":"game")+'.js?v=83"><\/script>');</script>
 <button id="switchMode" class="pill"></button>
 <script>if(!MOBILE)document.getElementById("hamburger").style.display="none";var b=document.getElementById("switchMode");document.getElementById("railLeft").appendChild(b);b.textContent=MOBILE?"電腦版":"手機版";b.onclick=function(){if(window.__saveGame)__saveGame();location.search="?mobile="+(MOBILE?"0":"1")};</script>
 </body>
